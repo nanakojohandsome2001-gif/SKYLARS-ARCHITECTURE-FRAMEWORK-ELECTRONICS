@@ -1,0 +1,196 @@
+[
+  {
+    "id": "sk-lap-001",
+    "name": "Apple MacBook Pro 16\"",
+    "slug": "macbook-pro-16-m3-max",
+    "brand": "Apple",
+    "category": "Laptops & Workstations",
+    "price_ghs": 35000.00,
+    "currency": "GHS",
+    "stock_quantity": 4,
+    "availability_status": "In Stock",
+    "fulfillment_node": "Accra Central Hub",
+    "variants": [
+      {
+        "variant_id": "mbp16-m3max-36-1tb",
+        "spec_label": "M3 Max / 36GB RAM / 1TB SSD",
+        "color": "Space Black",
+        "price_modifier_ghs": 0.00
+      },
+      {
+        "variant_id": "mbp16-m3max-48-2tb",
+        "spec_label": "M3 Max / 48GB RAM / 2TB SSD",
+        "color": "Space Black",
+        "price_modifier_ghs": 6500.00
+      }
+    ],
+    "tech_attributes": {
+      "processor": "Apple M3 Max (14-core CPU, 30-core GPU)",
+      "ram_gb": 36,
+      "storage_ssd": "1TB",
+      "screen_size_inches": 16.2,
+      "display": "Liquid Retina XDR (3456 x 2234, 120Hz ProMotion)",
+      "operating_system": "macOS Sonoma",
+      "smart_home_compatible": ["Apple HomeKit"]
+    },
+    "media": {
+      "thumbnail": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+      "gallery": [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+        "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9"
+      ]
+    }
+  },
+  {
+    "id": "sk-lap-002",
+    "name": "ASUS TUF Gaming F16",
+    "slug": "asus-tuf-gaming-f16-rtx4060",
+    "brand": "ASUS",
+    "category": "Laptops & Workstations",
+    "price_ghs": 23250.00,
+    "currency": "GHS",
+    "stock_quantity": 2,
+    "availability_status": "Low Stock",
+    "fulfillment_node": "Adenta Node",
+    "variants": [
+      {
+        "variant_id": "tuf-f16-i7-32-1tb",
+        "spec_label": "Core i7 14650HX / 32GB DDR5 / 1TB SSD / RTX 4060",
+        "color": "Mecha Gray",
+        "price_modifier_ghs": 0.00
+      }
+    ],
+    "tech_attributes": {
+      "processor": "Intel Core i7-14650HX",
+      "ram_gb": 32,
+      "storage_ssd": "1TB NVMe",
+      "screen_size_inches": 16.0,
+      "display": "FHD+ (1920 x 1200) 165Hz IPS",
+      "operating_system": "Windows 11 Pro",
+      "smart_home_compatible": []
+    },
+    "media": {
+      "thumbnail": "https://images.unsplash.com/photo-1603302576837-37561b2e2302",
+      "gallery": [
+        "https://images.unsplash.com/photo-1603302576837-37561b2e2302"
+      ]
+    }
+  },
+  {
+    "id": "sk-lap-003",
+    "name": "Dell Latitude 5420 Workstation",
+    "slug": "dell-latitude-5420-i7",
+    "brand": "Dell",
+    "category": "Laptops & Workstations",
+    "price_ghs": 19000.00,
+    "currency": "GHS",
+    "stock_quantity": 6,
+    "availability_status": "In Stock",
+    "fulfillment_node": "Madina Hub",
+    "variants": [
+      {
+        "variant_id": "lat5420-i7-32-512",
+        "spec_label": "Core i7 / 32GB RAM / 512GB SSD",
+        "color": "Titan Gray",
+        "price_modifier_ghs": 0.00
+      }
+    ],
+    "tech_attributes": {
+      "processor": "Intel Core i7-1185G7",
+      "ram_gb": 32,
+      "storage_ssd": "512GB NVMe",
+      "screen_size_inches": 14.0,
+      "display": "FHD (1920 x 1080) Anti-Glare",
+      "operating_system": "Windows 11 Pro",
+      "smart_home_compatible": []
+    },
+    "media": {
+      "thumbnail": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed",
+      "gallery": [
+        "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed"
+      ]
+    }
+  },
+  {
+    "id": "sk-watch-001",
+    "name": "Apple Watch Ultra 2",
+    "slug": "apple-watch-ultra-2-49mm",
+    "brand": "Apple",
+    "category": "Smartwatches & Wearables",
+    "price_ghs": 10990.00,
+    "currency": "GHS",
+    "stock_quantity": 5,
+    "availability_status": "In Stock",
+    "fulfillment_node": "Accra Central Hub",
+    "variants": [
+      {
+        "variant_id": "awu2-49-titanium-indigo",
+        "spec_label": "49mm Titanium / Indigo Alpine Loop",
+        "color": "Titanium",
+        "price_modifier_ghs": 0.00
+      },
+      {
+        "variant_id": "awu2-49-titanium-black",
+        "spec_label": "49mm Titanium / Black Ocean Band",
+        "color": "Titanium",
+        "price_modifier_ghs": 0.00
+      }
+    ],
+    "tech_attributes": {
+      "processor": "Apple S9 SiP",
+      "ram_gb": 2,
+      "storage_ssd": "64GB",
+      "screen_size_inches": 1.92,
+      "display": "Always-On Retina LTPO OLED (3000 nits)",
+      "operating_system": "watchOS 10",
+      "smart_home_compatible": ["Apple HomeKit"]
+    },
+    "media": {
+      "thumbnail": "https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d",
+      "gallery": [
+        "https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d"
+      ]
+    }
+  },
+  {
+    "id": "sk-watch-002",
+    "name": "Apple Watch Series 9",
+    "slug": "apple-watch-series-9-41mm",
+    "brand": "Apple",
+    "category": "Smartwatches & Wearables",
+    "price_ghs": 10100.00,
+    "currency": "GHS",
+    "stock_quantity": 8,
+    "availability_status": "In Stock",
+    "fulfillment_node": "Adenta Node",
+    "variants": [
+      {
+        "variant_id": "aws9-41-midnight",
+        "spec_label": "41mm GPS / Midnight Aluminum",
+        "color": "Midnight",
+        "price_modifier_ghs": 0.00
+      },
+      {
+        "variant_id": "aws9-41-starlight",
+        "spec_label": "41mm GPS / Starlight Aluminum",
+        "color": "Starlight",
+        "price_modifier_ghs": 0.00
+      }
+    ],
+    "tech_attributes": {
+      "processor": "Apple S9 SiP",
+      "ram_gb": 2,
+      "storage_ssd": "64GB",
+      "screen_size_inches": 1.69,
+      "display": "Always-On Retina LTPO OLED (2000 nits)",
+      "operating_system": "watchOS 10",
+      "smart_home_compatible": ["Apple HomeKit"]
+    },
+    "media": {
+      "thumbnail": "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1",
+      "gallery": [
+        "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1"
+      ]
+    }
+  }
+]
